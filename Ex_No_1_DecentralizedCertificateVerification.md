@@ -41,4 +41,5 @@ High-Level Overview:
 ```
 # Result:
 
-<img width="1916" height="1075" alt="Screenshot 2026-11-02 131921" src="https://github.com/user-attachments/assets/c13b5591-9b54-44d4-ba1c-17b6f6c57fa5" />
+<img width="1917" height="1078" alt="Screenshot 2026-11-30 194806" src="https://github.com/user-attachments/assets/2677ca9f-6e13-423e-b650-ade7b05b101c" />
+
